@@ -110,7 +110,6 @@ def process_file(file: io.BytesIO) -> pd.DataFrame:
     df["検索ステータス"] = status_notes
     return df
 
-
 def main():
     import streamlit as st
 
