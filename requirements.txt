@@ -3,3 +3,6 @@ streamlit
 pandas
 requests
 openpyxl
+selenium
+webdriver-manager
+beautifulsoup4
